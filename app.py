@@ -62,7 +62,7 @@ ENC_LIST = ["utf-8-sig", "utf-8", "gbk", "gb18030"]
 
 @st.cache_data(show_spinner=False)
 def load_sample_table() -> pd.DataFrame:
-    return pd.read_csv(os.path.join(DATA_DIR, "orders.csv"), encoding="utf-8-sig")
+    return pd.read_csv("orders.csv", encoding="utf-8-sig")
 
 
 @st.cache_data(show_spinner=False)
